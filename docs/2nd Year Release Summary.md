@@ -8,9 +8,11 @@ Many policy tools using ODRL only focus on small subsets of this policy language
 
 The tool is available to try live at [DIPS website](https://dips.soton.ac.uk/odrl-engine/odrl-engine-dashboard/), and the code is available [here](https://github.com/DATAPACT/ODRL-Engine). 
 
+For more information please contact [Dr Paolo Pareti](https://www.southampton.ac.uk/people/67xxy8/doctor-paolo-pareti)
+
 [▶ Watch the Policy Evaluation Demo](https://raw.githubusercontent.com/DATAPACT/ODRL-Engine/main/resources/Policy_Evaluation_Demo_July_2026.mp4)
 
-More information can be found [here](https://github.com/DATAPACT/PolicyEngine-DataPACT-documentation)
+More documentation can be found [here](https://github.com/DATAPACT/PolicyEngine-DataPACT-documentation)
 
 **Acknowledgement: The development and integration of this tool was funded by the DataPACT project, EC Horizon Europe Grant Agreement No. 101189771 (https://cordis.europa.eu/project/id/101189771) 
 
